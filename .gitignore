@@ -1,0 +1,50 @@
+# Rust build artifacts
+/target/
+**/target/
+Cargo.lock
+
+# Generated files
+*.exe
+*.pdb
+*.dll
+*.so
+*.dylib
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Rust specific
+**/*.rs.bk
+*.orig
+
+# Flycheck (Emacs)
+flycheck_*.el
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+
+# Log files
+*.log
+
+# Cache directories
+.cache/
